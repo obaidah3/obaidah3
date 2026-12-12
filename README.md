@@ -322,7 +322,7 @@ class AbdulRahman:
 
 <div align="center">
   <a href="https://www.linkedin.com/in/abdulrahman-essam-a600202a9"><img src="https://img.shields.io/badge/Let's_connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:abdulrahman.e.eissa@gmail.com"><img src="https://img.shields.io/badge/Write_me-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdulrahman.e.eissa@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Write_me-abdulrahman.e.eissa%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </div>
 
 <br/>
