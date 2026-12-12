@@ -165,11 +165,13 @@ class AbdulRahman:
 | **FedKG-Maint** | Leave-one-factory-out | PR-AUC **0.7623** (worst factory 0.7421) · 40/46 failures detected |
 | **RAG Support Chatbot** | Component accuracy | Language detection **99.50%** (17 languages) · sentiment 97.65% / 90.30% macro-F1 |
 | **ALPR** | Image quality / difficulty classifier | CNN **92.1%** accuracy · 0.971 ROC-AUC (SVM 89.1%, RF 87.2%, KNN 83.4%) |
+| **Phishing URL shortcuts** | Shape-stratified AUROC on held-out corpora (5 seeds) | PhiUSIIL-only **0.58–0.63** → pooled + canonical input + twins **0.91–0.95** · one-line rule alone: 99.56% on PhiUSIIL |
 | **Adversarial GA-GP** | MNIST, ε = 0.3, black-box | Baseline CNN broken **99.8%** of the time; label-only hard-voting ensemble held attack success to 30.8% |
 
 **What the dyno taught me**
 - Adding knowledge-graph evidence to LLM explanations raised citation coverage (93.9% → 99.2%) and actionability (3.33 → 4.25 / 5) — but faithfulness dropped (5.00 → 3.92 / 5). More context isn't automatically more truth. *(FedKG-Maint)*
 - Ensembles raise clean accuracy, yet adaptive attacks still beat them. Robustness has to be measured, not assumed. *(Adversarial GA-GP)*
+- Near-perfect accuracy can be a dataset artifact: a one-line rule scores 99.56% on PhiUSIIL. Pooling corpora and canonicalising the input did more than any fancy loss — and the consistency loss added nothing. Negative results belong in the report. *(Phishing URL study)*
 - A small student can recover most of a big teacher's accuracy — if you tune temperature and loss weight. *(Knowledge Distillation)*
 
 <br/>
@@ -193,6 +195,7 @@ class AbdulRahman:
 | **Signal processing** | FFT · STFT / ISTFT · MFCC · FIR filtering · log-Mel spectrograms | Arabic ASR · Parallel Speech Processing |
 | **Parallel computing** | MPI · OpenMP · hybrid parallelism · load balancing | Parallel Speech Processing · Audio HPC |
 | **Embedded & real-time** | Interrupts & ISRs · polling · debouncing · PWM · I²C · bare-metal AVR · sensor interfacing | Polling vs Interrupt · CryptoCore328 · IoT Safety |
+| **Robust ML evaluation** | Shortcut learning · leave-one-corpus-out testing · shape-stratified AUROC · consistency regularisation · GroupDRO · G-Pass@k stability · bootstrap confidence intervals · pre-registered criteria | Phishing URL study · LLM consistency project |
 | **Cybersecurity** | CIA triad · threats & attack vectors · network security (OSI / TCP-IP, firewalls, VPN, IDS/IPS) · cryptography · social engineering · SOC & incident response · OSINT · ethical-hacking basics | Mindset 90-hour track · Sprints Cybersecurity · CryptoCore328 (RC5) |
 | **Systems & networking** | CPU scheduling · paging · OSPF / BGP / SDN · TCP sockets · assemblers | Process Manager · Enterprise Network · Chat App · Assembler |
 
@@ -225,8 +228,8 @@ class AbdulRahman:
 | Layer | Everything I've used |
 |---|---|
 | **Languages** | Python · C++ (C++17) · C / Embedded C · AVR Assembly · C# · Java · JavaScript (ES6) · SQL · SAS · Lua · HTML5 · CSS3 |
-| **Deep learning & ML** | PyTorch · Torchvision · TensorFlow · Keras · Scikit-learn · Stable-Baselines3 · Gymnasium · pgmpy · MLxtend · UMAP |
-| **NLP, LLMs & retrieval** | Hugging Face Transformers · Sentence Transformers · DistilBERT · BERT / RoBERTa · Wav2Vec 2.0 · spaCy · NLTK · FAISS · ChromaDB · Ollama (Qwen2.5, LLaVA) · Groq API · LangChain text splitters · PyMuPDF · pdf2image / Poppler |
+| **Deep learning & ML** | PyTorch · Torchvision · TensorFlow · Keras · Scikit-learn · XGBoost · Stable-Baselines3 · Gymnasium · pgmpy · MLxtend · UMAP |
+| **NLP, LLMs & retrieval** | Hugging Face Transformers · Sentence Transformers · DistilBERT · BERT / RoBERTa · Wav2Vec 2.0 · spaCy · NLTK · FAISS · ChromaDB · Ollama (Qwen2.5, LLaVA) · Groq API · vLLM · LangChain text splitters · PyMuPDF · pdf2image / Poppler |
 | **Vision & image** | OpenCV · scikit-image · Tesseract / PyTesseract · Pillow · VGG19 · ResNet · EfficientNet · YOLO (ITI program) |
 | **Speech, audio & DSP** | Librosa · SoundFile · JiWER · FFTW3 · libsndfile |
 | **Data & analysis** | NumPy · Pandas · SciPy · Matplotlib · Seaborn · Plotly · Joblib · OpenPyXL · SheetJS · PuLP (CBC solver) · MNE · SAS (DATA step, PROC) |
@@ -294,6 +297,18 @@ class AbdulRahman:
 <br/>
 
 <img src="assets/section-route.svg" alt="09 — Next Lap" width="100%"/>
+
+### 🔭 On the track right now
+
+<table>
+  <tr>
+    <td width="50%"><img src="assets/card-llm-consistency.svg" alt="LLM Consistency Research — graduation project" width="100%"/></td>
+    <td width="50%"><img src="assets/card-phishing.svg" alt="Shortcut-Resistant Phishing URL Detection" width="100%"/></td>
+  </tr>
+</table>
+
+- **Graduation project (AI & Data Science, CSIT) — with a team of four and a supervisor.** *Measuring, diagnosing and repairing consistency failures in efficient LLMs, with a glass-box learning platform.* First step: reproducing the G-Pass@k stability protocol on DeepSeek-R1-Distill-Qwen-1.5B (MATH500-L5, 134 problems × 48 samples) with vLLM on Kaggle T4 GPUs, then auditing the grader before trusting any number. Next: a SymPy / Z3 step checker with a repair loop, plus model and decoding comparisons measured per token.
+- **Shortcut-resistant phishing URL detection.** A one-line rule reaches 99.56% on PhiUSIIL, so high accuracy there says little about phishing. In a leave-one-corpus-out study over five corpora (5 seeds), pooling corpora + canonical URL input + twin edits lifts shape-stratified AUROC on held-out corpora from 0.58–0.63 to 0.91–0.95. Consistency loss, GroupDRO, shape matching and reweighting did not beat that recipe. These are academic-dataset results, not a claim of real-world performance; a fresh-feed test is still open.
 
 ```text
 🧭  Heading toward  →  Autonomous driving, ADAS and intelligent connected vehicles
