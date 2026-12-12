@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="1200" height="76" role="img" aria-label="ENGINE SPECS">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e10600"/><stop offset="1" stop-color="#ff6a00"/></linearGradient>
+<linearGradient id="f" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#121722"/><stop offset="1" stop-color="#0b0e14"/></linearGradient></defs>
+<rect width="1200" height="76" rx="10" fill="url(#f)"/>
+<path d="M0 0 H92 L64 76 H0 Z" fill="url(#g)"/>
+<text x="26" y="47" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="26" font-weight="800" fill="#fff">04</text>
+<text x="118" y="38" font-family="'Segoe UI','Helvetica Neue',Arial,'Liberation Sans',sans-serif" font-size="27" font-weight="800" letter-spacing="3.2" fill="#ffffff">ENGINE SPECS</text>
+<text x="119" y="60" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" letter-spacing="1.5" fill="#8b95a5">// theory &amp; concepts — and where I used each one</text>
+<g transform="translate(1040,0)" opacity=".9">
+  <path d="M0 76 L40 0 H64 L24 76 Z" fill="#e10600" opacity=".22"/><path d="M42 76 L82 0 H98 L58 76 Z" fill="#e10600" opacity=".45"/><path d="M84 76 L124 0 H132 L92 76 Z" fill="#e10600"/>
+</g>
+<rect x="0" y="74" width="1200" height="2" fill="url(#g)" opacity=".5"/>
+<rect x="0" y="74" width="120" height="2" fill="#fff"><animate attributeName="x" from="-120" to="1200" dur="3.2s" repeatCount="indefinite"/></rect>
+</svg>

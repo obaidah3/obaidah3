@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Footer">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05070b"/><stop offset="1" stop-color="#2a0709"/></linearGradient>
+<linearGradient id="rd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#171a22"/><stop offset="1" stop-color="#07080c"/></linearGradient>
+<clipPath id="c"><rect width="1200" height="200" rx="14"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="200" fill="url(#s)"/>
+<rect y="140" width="1200" height="60" fill="url(#rd)"/><line x1="0" y1="140" x2="1200" y2="140" stroke="#e10600" stroke-width="1.6"/>
+<line x1="0" y1="168" x2="1200" y2="168" stroke="#e9ecf1" stroke-width="2.4" stroke-dasharray="40 30" opacity=".7"><animate attributeName="stroke-dashoffset" from="0" to="-70" dur=".5s" repeatCount="indefinite"/></line>
+<g><animateTransform attributeName="transform" type="translate" from="-460 0" to="1300 0" dur="7s" repeatCount="indefinite"/><g transform="translate(0,52) scale(0.78)">
+<defs>
+  <linearGradient id="bdf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3142"/><stop offset=".45" stop-color="#161b26"/><stop offset="1" stop-color="#090b10"/></linearGradient>
+  <linearGradient id="glf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a4a66"/><stop offset=".5" stop-color="#10151f"/><stop offset="1" stop-color="#05070b"/></linearGradient>
+  <linearGradient id="stf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e10600" stop-opacity=".1"/><stop offset=".5" stop-color="#e10600"/><stop offset="1" stop-color="#ff6a00"/></linearGradient>
+  <radialGradient id="hlf" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d6"/><stop offset="1" stop-color="#fff6d6" stop-opacity="0"/></radialGradient>
+</defs>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -1.3;0 0;0 -0.6;0 0" dur="0.9s" repeatCount="indefinite" additive="sum"/>
+<ellipse cx="205" cy="116" rx="190" ry="6" fill="#000" opacity=".55"/>
+<path d="M14 90 C14 80 20 74 34 71 L98 64 C118 50 146 36 186 31 C214 28 246 30 272 42 L318 58 L366 66 C384 70 392 78 392 90 L392 96 L336 96 A26 26 0 0 0 284 96 L121 96 A26 26 0 0 0 69 96 L14 96 Z" fill="url(#bdf)" stroke="#3b4358" stroke-width="1.2"/>
+<path d="M116 60 C134 46 156 39 188 36 C214 34 240 37 262 46 L292 57 Z" fill="url(#glf)" stroke="#2c3548" stroke-width="1"/>
+<path d="M196 36 L190 59" stroke="#0a0d13" stroke-width="3"/>
+<path d="M120 58 C140 46 160 41 184 38" stroke="#7da2d8" stroke-opacity=".35" stroke-width="1.4" fill="none"/>
+<path d="M30 77 L376 72" stroke="url(#stf)" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M286 79 L330 81" stroke="#0a0d13" stroke-width="2" opacity=".8"/>
+<rect x="13" y="72" width="9" height="8" rx="2" fill="#e10600"/><rect x="9" y="70" width="18" height="12" fill="#e10600" opacity=".25"/>
+<path d="M368 69 L390 74 L388 80 L364 76 Z" fill="#fff6d6"/><circle cx="384" cy="76" r="14" fill="url(#hlf)"/>
+<path d="M30 69 L100 62" stroke="#0a0d13" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(95,96)">
+  <circle r="21" fill="#07080b"/><circle r="21" fill="none" stroke="#1c2029" stroke-width="2"/>
+  <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.55s" repeatCount="indefinite"/>
+    <circle r="14.5" fill="#141821" stroke="#aeb4bf" stroke-width="2.2"/><line x1="0" y1="0" x2="13.00" y2="0.00" stroke="#d7dbe2" stroke-width="2.4" stroke-linecap="round"/><line x1="0" y1="0" x2="4.02" y2="12.36" stroke="#d7dbe2" stroke-width="2.4" stroke-linecap="round"/><line x1="0" y1="0" x2="-10.52" y2="7.64" stroke="#d7dbe2" stroke-width="2.4" stroke-linecap="round"/><line x1="0" y1="0" x2="-10.52" y2="-7.64" stroke="#d7dbe2" stroke-width="2.4" stroke-linecap="round"/><line x1="0" y1="0" x2="4.02" y2="-12.36" stroke="#d7dbe2" stroke-width="2.4" stroke-linecap="round"/>
+    <circle r="14.5" fill="none" stroke="#e10600" stroke-width="1.2" stroke-dasharray="6 85" /></g>
+  <circle r="3.4" fill="#e9ecf1"/><circle r="1.4" fill="#e10600"/>
+</g><g transform="translate(310,96)">
+  <circle r="21" fill="#07080b"/><circle r="21" fill="none" stroke="#1c2029" stroke-width="2"/>
+  <g><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.55s" repeatCount="indefinite"/>
+    <circle r="14.5" fill="#141821" stroke="#aeb4bf" stroke-width="2.2"/><line x1="0" y1="0" x2="13.00" y2="0.00" stroke="#d7dbe2" stroke-width="2.4" stroke-linecap="round"/><line x1="0" y1="0" x2="4.02" y2="12.36" stroke="#d7dbe2" stroke-width="2.4" stroke-linecap="round"/><line x1="0" y1="0" x2="-10.52" y2="7.64" stroke="#d7dbe2" stroke-width="2.4" stroke-linecap="round"/><line x1="0" y1="0" x2="-10.52" y2="-7.64" stroke="#d7dbe2" stroke-width="2.4" stroke-linecap="round"/><line x1="0" y1="0" x2="4.02" y2="-12.36" stroke="#d7dbe2" stroke-width="2.4" stroke-linecap="round"/>
+    <circle r="14.5" fill="none" stroke="#e10600" stroke-width="1.2" stroke-dasharray="6 85" /></g>
+  <circle r="3.4" fill="#e9ecf1"/><circle r="1.4" fill="#e10600"/>
+</g>
+</g></g></g>
+<text x="600" y="70" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,'Liberation Sans',sans-serif" font-size="26" font-weight="800" letter-spacing="4" fill="#fff">ENGINEERED FOR SPEED. BUILT WITH PURPOSE.</text>
+<text x="600" y="98" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" letter-spacing="4" fill="#e10600">— OBAIDAH —</text></g>
+<rect x=".5" y=".5" width="1199" height="199" rx="14" fill="none" stroke="#2a3142"/></svg>
