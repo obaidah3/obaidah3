@@ -6,7 +6,7 @@
   <a href="https://www.ejust.edu.eg" target="_blank"><img src="https://img.shields.io/badge/EJUST-Egypt--Japan_University-e10600?style=for-the-badge&labelColor=0d1117" alt="EJUST"/></a>
   <a href="https://csit.ejust.edu.eg/degree-awarded" target="_blank"><img src="https://img.shields.io/badge/CSIT-AI_%26_Data_Science_(AID)-ff6a00?style=for-the-badge&labelColor=0d1117" alt="CSIT AID"/></a>
   <a href="https://www.linkedin.com/in/abdulrahman-essam-a600202a9" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:abdulrahman.320230120@ejust.edu.eg"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdulrahman.e.eissa@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-abdulrahman.e.eissa%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://komarev.com/ghpvc/?username=obaidah3&style=for-the-badge&color=e10600&label=PROFILE+VIEWS" alt="Profile Views"/>
 </div>
 
